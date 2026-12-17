@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{AED68F1D-E6A2-4953-B31D-FB3FA15A6134}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CapaLogica</RootNamespace>
+    <AssemblyName>CapaLogica</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AlmacenDetalle_L.cs" />
+    <Compile Include="almacen_L.cs" />
+    <Compile Include="categorias_L.cs" />
+    <Compile Include="clientes_L.cs" />
+    <Compile Include="DocumentoCompraCabecera_L.cs" />
+    <Compile Include="DocumentoCompraDetalle_L.cs" />
+    <Compile Include="DocumentoVentaCabecera_L.cs" />
+    <Compile Include="DocumentoVentaDetalle_L.cs" />
+    <Compile Include="empresa_L.cs" />
+    <Compile Include="EstadoGeneral_L.cs" />
+    <Compile Include="Inventario_L.cs" />
+    <Compile Include="marcas_L.cs" />
+    <Compile Include="MENU_L.cs" />
+    <Compile Include="perfil_L.cs" />
+    <Compile Include="productos_L.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="proveedores_L.cs" />
+    <Compile Include="sedes_L.cs" />
+    <Compile Include="SerieCorrelativo_L.cs" />
+    <Compile Include="tipodocuemntoIdentidad_L.cs" />
+    <Compile Include="TipoDocumento_L.cs" />
+    <Compile Include="TipoPago_L.cs" />
+    <Compile Include="tipopersona_L.cs" />
+    <Compile Include="UnidadMedida_L.cs" />
+    <Compile Include="usuarios_L.cs" />
+    <Compile Include="USUARIO_MENU_L.cs" />
+    <Compile Include="usuario_perfil_L.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CapaDatos\CapaDatos.csproj">
+      <Project>{d933f98d-46b7-4924-a9b2-7cdf87b3ecc9}</Project>
+      <Name>CapaDatos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CapaEntidades\CapaEntidades.csproj">
+      <Project>{f159e81b-1327-42f6-993b-4ad6fc46b199}</Project>
+      <Name>CapaEntidades</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
