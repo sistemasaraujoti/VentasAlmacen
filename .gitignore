@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+# Compilación
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+# NuGet (se restauran con "nuget restore")
+packages/
+# Frontend de terceros (descargar por separado, ver README)
+CapaWeb/AdminLTE-master/
+node_modules/
+# Configuración local y secretos
+*.bak
+*.mdf
+*.ldf
+*.pfx
+.env
+appsettings.local.json
+# Sistema
+Thumbs.db
+.DS_Store
+*.log
