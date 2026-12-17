@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="C#" Debug="true" Service="CapaWeb.ServiceVentas" CodeBehind="ServiceVentas.svc.cs" %>

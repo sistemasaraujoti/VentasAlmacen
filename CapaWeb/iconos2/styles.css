@@ -1,0 +1,193 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: "untitled-font-1";
+  src:url("fonts/untitled-font-1.eot");
+  src:url("fonts/untitled-font-1.eot?#iefix") format("embedded-opentype"),
+    url("fonts/untitled-font-1.woff") format("woff"),
+    url("fonts/untitled-font-1.ttf") format("truetype"),
+    url("fonts/untitled-font-1.svg#untitled-font-1") format("svg");
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+[data-icon]:before {
+  font-family: "untitled-font-1" !important;
+  content: attr(data-icon);
+  font-style: normal !important;
+  font-weight: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  speak: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[class^="icon-"]:before,
+[class*=" icon-"]:before {
+  font-family: "untitled-font-1" !important;
+  font-style: normal !important;
+  font-weight: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  speak: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-anadir:before {
+  content: "\61";
+}
+.icon-cumple:before {
+  content: "\62";
+}
+.icon-torso-business:before {
+  content: "\63";
+}
+.icon-nuevos:before {
+  content: "\64";
+}
+.icon-noticia:before {
+  content: "\65";
+}
+.icon-guardar:before {
+  content: "\66";
+}
+.icon-bullhorn:before {
+  content: "\67";
+}
+.icon-perfil:before {
+  content: "\68";
+}
+.icon-quienesomos:before {
+  content: "\69";
+}
+.icon-finanzas:before {
+  content: "\6a";
+}
+.icon-mantenimiento:before {
+  content: "\6b";
+}
+.icon-foto:before {
+  content: "\6c";
+}
+.icon-boleta:before {
+  content: "\6d";
+}
+.icon-misfinanzas:before {
+  content: "\6e";
+}
+.icon-signal:before {
+  content: "\6f";
+}
+.icon-exit:before {
+  content: "\70";
+}
+.icon-cancelar:before {
+  content: "\71";
+}
+.icon-mapa:before {
+  content: "\72";
+}
+.icon-cronograma:before {
+  content: "\73";
+}
+.icon-pdf:before {
+  content: "\74";
+}
+.icon-subirarchivo:before {
+  content: "\75";
+}
+.icon-archivo:before {
+  content: "\76";
+}
+.icon-ayuda:before {
+  content: "\77";
+}
+.icon-registro:before {
+  content: "\78";
+}
+.icon-reglamento:before {
+  content: "\79";
+}
+.icon-descarga:before {
+  content: "\7a";
+}
+.icon-recicle:before {
+  content: "\42";
+}
+.icon-spinner:before {
+  content: "\41";
+}
+.icon-historia:before {
+  content: "\43";
+}
+.icon-buscar:before {
+  content: "\44";
+}
+.icon-check:before {
+  content: "\45";
+}
+.icon-instagram:before {
+  content: "\46";
+}
+.icon-twitter:before {
+  content: "\47";
+}
+.icon-facebook:before {
+  content: "\48";
+}
+.icon-linkedin:before {
+  content: "\49";
+}
+.icon-youtube:before {
+  content: "\4a";
+}
+.icon-reporte:before {
+  content: "\4b";
+}
+.icon-quitar:before {
+  content: "\4c";
+}
+.icon-compras:before {
+  content: "\4d";
+}
+.icon-ventas:before {
+  content: "\4e";
+}
+.icon-almacen:before {
+  content: "\4f";
+}
+.icon-reportventas:before {
+  content: "\50";
+}
+.icon-grafestad:before {
+  content: "\51";
+}
+.icon-database:before {
+  content: "\52";
+}
+.icon-derecha:before {
+  content: "\53";
+}
+.icon-editar:before {
+  content: "\54";
+}
+.icon-excel:before {
+  content: "\55";
+}
+.icon-barcode:before {
+  content: "\56";
+}
+.icon-print:before {
+  content: "\57";
+}
+.icon-reports:before {
+  content: "\58";
+}
+.icon-salida:before {
+  content: "\59";
+}
